@@ -6,7 +6,7 @@ title: "Formalize NP versus coNP Problem in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/np-versus-conp-problem/#step-pm-011-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of NP vers
 ### Unlocks
 
 - [[programs/np-versus-conp-problem/pm-011-frontier|Map barriers, subcases & attack frontier for NP versus coNP Problem]]
+- [[programs/np-versus-conp-problem/frt_9094bce561c0|Push the frontier: NP versus coNP Problem]]
 
 <!-- agihome:end -->
 

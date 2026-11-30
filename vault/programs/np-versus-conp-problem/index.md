@@ -27,6 +27,8 @@ Determine whether NP = coNP, that is, whether the class NP is closed under compl
 
 - [[programs/np-versus-conp-problem/pm-011-formalize|Formalize NP versus coNP Problem in Lean 4]] `verified` · w20
 - [[programs/np-versus-conp-problem/pm-011-frontier|Map barriers, subcases & attack frontier for NP versus coNP Problem]] `verified` · w30
+- [[programs/np-versus-conp-problem/frt_9094bce561c0|Push the frontier: NP versus coNP Problem]] `verified` · w60
+- [[programs/np-versus-conp-problem/task_a2632979baf24b52|Normalize bounded-length witnesses to one exact uniform length]] `verified` · w10
 
 <!-- agihome:end -->
 

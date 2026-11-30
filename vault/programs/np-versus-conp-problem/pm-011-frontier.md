@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for NP versus coNP Problem"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/np-versus-conp-problem/#step-pm-011-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/np-versus-conp-problem/pm-011-formalize|Formalize NP versus coNP Problem in Lean 4]]
+
+### Unlocks
+
+- [[programs/np-versus-conp-problem/frt_9094bce561c0|Push the frontier: NP versus coNP Problem]]
 
 <!-- agihome:end -->
 
